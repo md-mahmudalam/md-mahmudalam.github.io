@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="refresh" content="0; url=./Mahmud">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mahmud Portfolio</title>
+    <link rel="canonical" href="./Mahmud">
+    <script>window.location.replace(new URL('./Mahmud', window.location.href));</script>
+  </head>
+  <body>
+    <p>Opening <a href="./Mahmud">Mahmud’s portfolio</a>…</p>
+  </body>
+</html>
